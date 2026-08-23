@@ -10,6 +10,3 @@ I'm a Software Engineer focused on building clean, maintainable, and scalable so
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ded-lmfao&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=ded-lmfao&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
